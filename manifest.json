@@ -1,0 +1,27 @@
+{
+  "slug": "mercado-pago-liquidity-arbitrage-d-0-fee-opt",
+  "name": "Mercado Pago Liquidity Arbitrage & D+0 Fee Optimizer",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • FinOps & Cash Flow Optimization",
+  "pitch_summary": "Automates the real-time selection of payment liberation windows (D+0 vs D+14) based on daily cash flow velocity and calculates the exact net margin impact of PIX vs Credit Card fees to prevent hidden capital erosion. It reconciles payout discrepancies against API-reported fee structures to recover lost margin from miscalculated settlement dates.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_liquidity_impact",
+    "reconcile_payout_settlement",
+    "optimize_liberation_window"
+  ],
+  "sample_payload": {
+    "merchant_id": "MP-992837465",
+    "target_liberation_days": 0,
+    "current_fee_rate": 0.0499,
+    "daily_transaction_volume": 15000.5,
+    "cost_of_capital_percentage": 0.012,
+    "enable_auto_switch": true
+  },
+  "scopes": [
+    "offline_access",
+    "payments.read",
+    "payments.write"
+  ],
+  "payment_url": "https://buy.stripe.com/7sYdRb681g8G4y0awj9N107"
+}
